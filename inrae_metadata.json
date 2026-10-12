@@ -1,0 +1,983 @@
+{
+  "id": 107624,
+  "identifier": "52J8YS",
+  "persistentUrl": "https://doi.org/10.15454/52J8YS",
+  "protocol": "doi",
+  "authority": "10.15454",
+  "publisher": "Recherche Data Gouv",
+  "publicationDate": "2022-02-10",
+  "storageIdentifier": "inrae://10.15454/52J8YS",
+  "metadataLanguage": "en",
+  "latestVersion": {
+    "id": 271993,
+    "datasetId": 107624,
+    "datasetPersistentId": "doi:10.15454/52J8YS",
+    "storageIdentifier": "inrae://10.15454/52J8YS",
+    "versionNumber": 1,
+    "versionMinorNumber": 1,
+    "versionState": "RELEASED",
+    "UNF": "UNF:6:capwaV9xtxA7yRoLtiHVBA==",
+    "lastUpdateTime": "2024-06-06T09:11:45Z",
+    "releaseTime": "2024-06-06T09:11:45Z",
+    "createTime": "2024-06-06T09:07:40Z",
+    "publicationDate": "2022-02-10",
+    "citationDate": "2022-02-10",
+    "license": {
+      "name": "etalab 2.0",
+      "uri": "https://spdx.org/licenses/etalab-2.0.html",
+      "iconUri": "https://entrepot.recherche.data.gouv.fr/assets/licence-ouverte.png"
+    },
+    "fileAccessRequest": false,
+    "metadataBlocks": {
+      "citation": {
+        "displayName": "Citation Metadata",
+        "name": "citation",
+        "fields": [
+          {
+            "typeName": "title",
+            "multiple": false,
+            "typeClass": "primitive",
+            "value": "Data on cow activity in relation to health and welfare"
+          },
+          {
+            "typeName": "subtitle",
+            "multiple": false,
+            "typeClass": "primitive",
+            "value": "Cow behavior linked to oestrus, diseases, lameness, ..."
+          },
+          {
+            "typeName": "alternativeTitle",
+            "multiple": false,
+            "typeClass": "primitive",
+            "value": "Hourly cow activity level and anomalies label"
+          },
+          {
+            "typeName": "datasetContact",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "datasetContactName": {
+                  "typeName": "datasetContactName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Lardy, Romain"
+                },
+                "datasetContactAffiliation": {
+                  "typeName": "datasetContactAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "INRAE - Institut national de recherche pour l'agriculture, l'alimentation et l'environnement"
+                },
+                "datasetContactEmail": {
+                  "typeName": "datasetContactEmail",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Romain.Lardy@inrae.fr"
+                }
+              },
+              {
+                "datasetContactName": {
+                  "typeName": "datasetContactName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Mialon, Marie-Madeleine"
+                },
+                "datasetContactAffiliation": {
+                  "typeName": "datasetContactAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "INRAE - Institut national de recherche pour l'agriculture, l'alimentation et l'environnement"
+                },
+                "datasetContactEmail": {
+                  "typeName": "datasetContactEmail",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "marie-madeleine.richard@inrae.fr"
+                }
+              },
+              {
+                "datasetContactName": {
+                  "typeName": "datasetContactName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Veissier, Isabelle"
+                },
+                "datasetContactAffiliation": {
+                  "typeName": "datasetContactAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "INRAE - Institut national de recherche pour l'agriculture, l'alimentation et l'environnement"
+                },
+                "datasetContactEmail": {
+                  "typeName": "datasetContactEmail",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "isabelle.veissier@inrae.fr"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "author",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Lardy, Romain"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0003-1338-8553"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Mialon, Marie-Madeleine"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0002-2356-4365"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Wagner, Nicolas"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0002-5480-0500"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Gaudron, Yoan"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0003-4399-9910"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Meunier, Bruno"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0002-8188-405X"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Sloth, Karen Helle"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "GEA Farm Technologies GmbH, N\u00f8rsskovvej 1B, DK-8660 Skanderborg, Denmark"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0001-5938-3489"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Ledoux Doroth\u00e9e"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0001-5448-5689"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Silberberg, Mathieu"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0003-3345-8088"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "de Boyer des Roches, Alice"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0002-6903-7456"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Ruin, Quentin"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0001-8811-1255"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Bouchon, Matthieu"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, Herbip\u00f4le, 63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0002-7175-7233"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Ciri\u00e9,Carole"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, Herbip\u00f4le, 63122 Saint-Gen\u00e8s-Champanelle, France"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Antoine, Violaine"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, CNRS, UMR 6158 LIMOS, Campus des C\u00e9zeaux \u2013 BP 10125, F-63173 Aubi\u00e8re cedex, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0002-0981-3505"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Koko, Jonas"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, CNRS, UMR 6158 LIMOS, Campus des C\u00e9zeaux \u2013 BP 10125, F-63173 Aubi\u00e8re cedex, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0002-0970-5002"
+                }
+              },
+              {
+                "authorName": {
+                  "typeName": "authorName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Veissier, Isabelle"
+                },
+                "authorAffiliation": {
+                  "typeName": "authorAffiliation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Universit\u00e9 Clermont Auvergne, INRAE, VetAgro Sup, UMR Herbivores, F-63122 Saint-Gen\u00e8s-Champanelle, France"
+                },
+                "authorIdentifierScheme": {
+                  "typeName": "authorIdentifierScheme",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "ORCID"
+                },
+                "authorIdentifier": {
+                  "typeName": "authorIdentifier",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "0000-0002-8497-5395"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "producer",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "producerName": {
+                  "typeName": "producerName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Institut national de recherche pour l'agriculture, l'alimentation et l'environnement"
+                },
+                "producerAbbreviation": {
+                  "typeName": "producerAbbreviation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "INRAE"
+                },
+                "producerURL": {
+                  "typeName": "producerURL",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "https://www.inrae.fr/"
+                }
+              },
+              {
+                "producerName": {
+                  "typeName": "producerName",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "GEA Farm Technologies"
+                },
+                "producerURL": {
+                  "typeName": "producerURL",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "https://www.gea.com/en/dairy-farming/index.jsp"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "dsDescription",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "dsDescriptionValue": {
+                  "typeName": "dsDescriptionValue",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "This dataset contains hours per hours the activity level of cows on four farms. These data were used in Wagner et al. 2021. The dataset contains 4 files, one for each farm. Files are structured as follows:\n<ul>\n<li>cow working id;</li>\n<li>date;</li>\n<li>hour (integer);</li>\n<li>the time (s) spent 'walking' during one hour (the cow is positioned 'in alleys');</li>\n<li>the time (s) spent 'resting\u2019 during one hour (the cow is in a resting area (typically cubicles));</li>\n<li>the time (s) spent 'eating' during one hour (the cow is positioned at the feeding table);</li>\n<li>the activity level (unitless), which is the weighted sum of the time spent in each activity (with the following weights: -0.23 for resting, +0.16 for in alleys, and +0.42 for eating). Due to the weights, the hourly activity level can range from -828 (i.e. -0.23*3600) to 1512 (i.e. 0.42*3600);</li>\n<li>finally, for each of the 11 types of events, a boolean is provided, for the question \"is there this type of event on this hour ?\" (i.e. 1 means this type of event were reported for this hour; 0 means that this type of event were not reported for this hour). Note that in fact daily events are reported here at hourly scale.\n<br>\nThere are 11 types of events:</li>\n<ul>\n<li><b>oestrus</b>;</li>\n<li><b>calving</b>;</li>\n<li><b>lameness</b> includes all types of lameness and issues on claw or leg;</li>\n<li><b>mastitis</b> includes all types of mastitis;</li>\n<li>Event <b>LPS</b> is specific to experimentation as it is for administered lipopolysaccharide (LPS) in the mammary gland on one day to induce inflammation;</li>\n<li>Event <b>acidosis</b> stands for subacute ruminal acidosis;</li>\n<li>Event labelled <b>'other_disease\u2019</b>, which contains all other diseases such as colic, diarrhea, ketosis, milk fever or other infectious disease;</li>\n<li>Event <b>accidents</b> contains all types of accidents such as retained placenta or vaginal laceration;</li>\n<li>Event <b>disturbance</b> is mild intervention on animal (e.g. late feeding, alarm test, animal tied for injection, claw trimming, drying of the cow) and other issues on the day but that did not concerned management changes;</li>\n<li>Event <b>mixing</b> is for when cows were mixed or moved to another park.</li>\n<li>Event labelled <b>\u2018management_changes\u2019</b> contains marginal management such as ration changes or bed filling. This event is reported in the dataset, but is not considered as influent on the animal behaviour;</li>\n</ul></ul>\n<li>A final Boolean sum up the information on whether this hour is considered as normal (i.e. if all the booleans (without considering the management changes one) are equal to 0 then this hour can be considered as normal, then the boolean is set to 1).</li>\n<br>\n\nDataset 2 was also used in Wagner et al., 2020 https://doi.org/10.1016/j.compag.2020.105233 and in Wagner et al., 2020, https://doi.org/10.1007/978-3-030-59491-6_32"
+                },
+                "dsDescriptionDate": {
+                  "typeName": "dsDescriptionDate",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "2021-03-08"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "language",
+            "multiple": true,
+            "typeClass": "controlledVocabulary",
+            "value": [
+              "English"
+            ]
+          },
+          {
+            "typeName": "subject",
+            "multiple": true,
+            "typeClass": "controlledVocabulary",
+            "value": [
+              "Agricultural Sciences",
+              "Medicine, Health and Life Sciences"
+            ]
+          },
+          {
+            "typeName": "topicClassification",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "topicClassValue": {
+                  "typeName": "topicClassValue",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Animal Breeding and Animal Products"
+                }
+              },
+              {
+                "topicClassValue": {
+                  "typeName": "topicClassValue",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Animal Health and Pathology"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "kindOfData",
+            "multiple": true,
+            "typeClass": "controlledVocabulary",
+            "value": [
+              "Dataset"
+            ]
+          },
+          {
+            "typeName": "dataOrigin",
+            "multiple": true,
+            "typeClass": "controlledVocabulary",
+            "value": [
+              "observational data",
+              "experimental data"
+            ]
+          },
+          {
+            "typeName": "lifeCycleStep",
+            "multiple": true,
+            "typeClass": "controlledVocabulary",
+            "value": [
+              "Data collection",
+              "Data processing: Classification",
+              "Data processing: Weighting"
+            ]
+          },
+          {
+            "typeName": "publication",
+            "multiple": true,
+            "typeClass": "compound",
+            "value": [
+              {
+                "publicationRelationType": {
+                  "typeName": "publicationRelationType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "IsCitedBy"
+                },
+                "publicationCitation": {
+                  "typeName": "publicationCitation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Wagner N., Mialon M.-M., Sloth K. H. , Lardy R., Ledoux D., Silberberg M., de Boyer des Roches A., Veissier I., 2021. Detection of Changes in the Circadian Rhythm of Cattle in Relation to Disease, Stress, and Reproductive Events. Methods, 186, 14-21,  2021. https://doi.org/10.1016/j.ymeth.2020.09.003."
+                },
+                "publicationIDType": {
+                  "typeName": "publicationIDType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "doi"
+                },
+                "publicationIDNumber": {
+                  "typeName": "publicationIDNumber",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "10.1016/j.ymeth.2020.09.003"
+                },
+                "publicationURL": {
+                  "typeName": "publicationURL",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "http://www.sciencedirect.com/science/article/pii/S1046202320301985"
+                }
+              },
+              {
+                "publicationRelationType": {
+                  "typeName": "publicationRelationType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "IsCitedBy"
+                },
+                "publicationCitation": {
+                  "typeName": "publicationCitation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Wagner, Nicolas, Violaine Antoine, Marie-Madeleine Mialon, Romain Lardy, Mathieu Silberberg, Jonas Koko, et Isabelle Veissier. \u00ab\u00a0Machine Learning to Detect Behavioural Anomalies in Dairy Cows under Subacute Ruminal Acidosis\u00a0\u00bb. Computers and Electronics in Agriculture 170 (1 mars 2020): 105233. https://doi.org/10.1016/j.compag.2020.105233."
+                },
+                "publicationIDType": {
+                  "typeName": "publicationIDType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "doi"
+                },
+                "publicationIDNumber": {
+                  "typeName": "publicationIDNumber",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "10.1016/j.compag.2020.105233"
+                },
+                "publicationURL": {
+                  "typeName": "publicationURL",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "http://www.sciencedirect.com/science/article/pii/S0168169919314905"
+                }
+              },
+              {
+                "publicationRelationType": {
+                  "typeName": "publicationRelationType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "IsCitedBy"
+                },
+                "publicationCitation": {
+                  "typeName": "publicationCitation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Wagner, Nicolas, Violaine Antoine, Jonas Koko, Marie-Madeleine Mialon, Romain Lardy, et Isabelle Veissier. \u00ab\u00a0Comparison of Machine Learning Methods to Detect Anomalies in the Activity of Dairy Cows\u00a0\u00bb. In Foundations of Intelligent Systems, \u00e9dit\u00e9 par Denis Helic, Gerhard Leitner, Martin Stettinger, Alexander Felfernig, et Zbigniew W. Ra\u015b, 342\u201151. Lecture Notes in Computer Science. Cham: Springer International Publishing, 2020. https://doi.org/10.1007/978-3-030-59491-6_32."
+                },
+                "publicationIDType": {
+                  "typeName": "publicationIDType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "doi"
+                },
+                "publicationIDNumber": {
+                  "typeName": "publicationIDNumber",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "10.1007/978-3-030-59491-6_32"
+                },
+                "publicationURL": {
+                  "typeName": "publicationURL",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "https://link.springer.com/chapter/10.1007%2F978-3-030-59491-6_32"
+                }
+              },
+              {
+                "publicationRelationType": {
+                  "typeName": "publicationRelationType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "IsCitedBy"
+                },
+                "publicationCitation": {
+                  "typeName": "publicationCitation",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Lardy, Romain, Quentin Ruin, et Isabelle Veissier. \u00ab\u00a0Discriminating Pathological, Reproductive or Stress Conditions in Cows Using Machine Learning on Sensor-Based Activity Data\u00a0\u00bb. Computers and Electronics in Agriculture 204 (2023): 107556. https://doi.org/10.1016/j.compag.2022.107556."
+                },
+                "publicationIDType": {
+                  "typeName": "publicationIDType",
+                  "multiple": false,
+                  "typeClass": "controlledVocabulary",
+                  "value": "doi"
+                },
+                "publicationIDNumber": {
+                  "typeName": "publicationIDNumber",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "10.1016/j.compag.2022.107556"
+                },
+                "publicationURL": {
+                  "typeName": "publicationURL",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "https://www.sciencedirect.com/science/article/pii/S016816992200864X"
+                }
+              }
+            ]
+          },
+          {
+            "typeName": "relatedMaterial",
+            "multiple": true,
+            "typeClass": "primitive",
+            "value": [
+              "CowView system (GEA Farm Technology,B\u00f4nen, Germany), which is an RTLS that gives the position of each cow in a barn every second. Each cow is equipped with a tag on its neck collar. The position of the cow is determined by triangulation based on radio waves emitted by the tag and captured by fixed antennas in the barn."
+            ]
+          },
+          {
+            "typeName": "depositor",
+            "multiple": false,
+            "typeClass": "primitive",
+            "value": "Lardy, Romain"
+          },
+          {
+            "typeName": "dateOfDeposit",
+            "multiple": false,
+            "typeClass": "primitive",
+            "value": "2021-03-08"
+          }
+        ]
+      },
+      "geospatial": {
+        "displayName": "Geospatial Metadata",
+        "name": "geospatial",
+        "fields": []
+      },
+      "socialscience": {
+        "displayName": "Social Science and Humanities Metadata",
+        "name": "socialscience",
+        "fields": []
+      },
+      "biomedical": {
+        "displayName": "Life Sciences Metadata",
+        "name": "biomedical",
+        "fields": [
+          {
+            "typeName": "studyAssayOrganism",
+            "multiple": true,
+            "typeClass": "controlledVocabulary",
+            "value": [
+              "Bos taurus"
+            ]
+          },
+          {
+            "typeName": "studyAssayOtherMeasurmentType",
+            "multiple": true,
+            "typeClass": "primitive",
+            "value": [
+              "behavior"
+            ]
+          }
+        ]
+      },
+      "journal": {
+        "displayName": "Journal Metadata",
+        "name": "journal",
+        "fields": []
+      },
+      "semantics": {
+        "displayName": "Semantic resource",
+        "name": "semantics",
+        "fields": []
+      }
+    },
+    "files": [
+      {
+        "description": "This dataset contains data for 28 cows monitored for 6 months (5124 cow * day). Due to some missing data, the dataset only contains 107,665 cow*hour observations (12.4% of missing data). Dataset1 comes from INRAE Herbip\u00f4le experimental farm (DOI: https://doi.org/10.15454/1.5572318050509348E12). The cows were milked at fixed times twice a day. The food was delivered in the morning then pushed back close to the feeding gates three times in the afternoon. The cows were administered lipopolysaccharide (LPS) in the mammary gland on one day to induce inflammation.  This dataset contains events of oestrus, calving, lameness, mastitis, LPS, other disease, disturbance and mixing, but no occurrences of acidosis, accidents or marginal management changes.",
+        "label": "dataset1.tab",
+        "restricted": false,
+        "version": 1,
+        "datasetVersionId": 271993,
+        "dataFile": {
+          "id": 123123,
+          "persistentId": "doi:10.15454/52J8YS/M53C95",
+          "pidURL": "https://doi.org/10.15454/52J8YS/M53C95",
+          "filename": "dataset1.tab",
+          "contentType": "text/tab-separated-values",
+          "filesize": 7880048,
+          "description": "This dataset contains data for 28 cows monitored for 6 months (5124 cow * day). Due to some missing data, the dataset only contains 107,665 cow*hour observations (12.4% of missing data). Dataset1 comes from INRAE Herbip\u00f4le experimental farm (DOI: https://doi.org/10.15454/1.5572318050509348E12). The cows were milked at fixed times twice a day. The food was delivered in the morning then pushed back close to the feeding gates three times in the afternoon. The cows were administered lipopolysaccharide (LPS) in the mammary gland on one day to induce inflammation.  This dataset contains events of oestrus, calving, lameness, mastitis, LPS, other disease, disturbance and mixing, but no occurrences of acidosis, accidents or marginal management changes.",
+          "storageIdentifier": "inrae://prod-datainra:17db556a7f3-ed6b971077c0",
+          "originalFileFormat": "text/csv",
+          "originalFormatLabel": "Comma Separated Values",
+          "originalFileSize": 8095538,
+          "originalFileName": "dataset1-1.csv",
+          "UNF": "UNF:6:as8oJDv7ioy3UicoJS0IPA==",
+          "rootDataFileId": -1,
+          "md5": "2e854db642ec6af45c479a0a7fa38221",
+          "checksum": {
+            "type": "MD5",
+            "value": "2e854db642ec6af45c479a0a7fa38221"
+          },
+          "creationDate": "2021-12-13"
+        }
+      },
+      {
+        "description": "This dataset contains data for 28 cows monitored during 2 months (60days) (1680 cow * day). Due to some missing data, the dataset only contains 40,246 cow*hour observations (0.2% of missing data). Dataset 2 comes from INRAE Herbip\u00f4le experimental farm (DOI: https://doi.org/10.15454/1.5572318050509348E12). The cows were milked at fixed times twice a day, and fed twice a day. Half of the cows received a high-starch diet during 1 month to induce sub-acute ruminal acidosis. This dataset contains events of oestrus, lameness, mastitis, acidosis, other disease, disturbance and marginal management changes, but no occurrences of calving, LPS, accidents or mixing.",
+        "label": "dataset2.tab",
+        "restricted": false,
+        "version": 1,
+        "datasetVersionId": 271993,
+        "dataFile": {
+          "id": 123246,
+          "persistentId": "doi:10.15454/52J8YS/HDKEGY",
+          "pidURL": "https://doi.org/10.15454/52J8YS/HDKEGY",
+          "filename": "dataset2.tab",
+          "contentType": "text/tab-separated-values",
+          "filesize": 2956295,
+          "description": "This dataset contains data for 28 cows monitored during 2 months (60days) (1680 cow * day). Due to some missing data, the dataset only contains 40,246 cow*hour observations (0.2% of missing data). Dataset 2 comes from INRAE Herbip\u00f4le experimental farm (DOI: https://doi.org/10.15454/1.5572318050509348E12). The cows were milked at fixed times twice a day, and fed twice a day. Half of the cows received a high-starch diet during 1 month to induce sub-acute ruminal acidosis. This dataset contains events of oestrus, lameness, mastitis, acidosis, other disease, disturbance and marginal management changes, but no occurrences of calving, LPS, accidents or mixing.",
+          "storageIdentifier": "inrae://prod-datainra:17de135ff9b-f11ddde53800",
+          "originalFileFormat": "text/csv",
+          "originalFormatLabel": "Comma Separated Values",
+          "originalFileSize": 3077197,
+          "originalFileName": "dataset2-1.csv",
+          "UNF": "UNF:6:vctPu7fY28WkMp9rLJ2nEQ==",
+          "rootDataFileId": -1,
+          "md5": "0384d267096e1ef9e8b2efa353fab440",
+          "checksum": {
+            "type": "MD5",
+            "value": "0384d267096e1ef9e8b2efa353fab440"
+          },
+          "creationDate": "2021-12-22"
+        }
+      },
+      {
+        "description": "This dataset contains data for 30 cows monitored for 40 or 41 days, resulting in 1220 cow * day dataset. Due to some missing data, the dataset only contains 26,224 cow*hour observations (10.4% of missing data). Dataset 3 comes from three commercial farms. On two farms, the cows were milked at fixed times twice or three times a day, and food was delivered twice a day or only once in the morning then pushed back after each milking. The third farm was equipped with an automatic milking system, so the cows had no fixed milking times. Food was delivered in the morning and regularly pushed back by a robot. Milk was sampled daily to analyse its progesterone content; oestrus was identified by a sudden drop in progesterone for at least 3 consecutive days. This dataset contains only events of oestrus and no other types of events.",
+        "label": "dataset3.tab",
+        "restricted": false,
+        "version": 1,
+        "datasetVersionId": 271993,
+        "dataFile": {
+          "id": 123247,
+          "persistentId": "doi:10.15454/52J8YS/FMO6A8",
+          "pidURL": "https://doi.org/10.15454/52J8YS/FMO6A8",
+          "filename": "dataset3.tab",
+          "contentType": "text/tab-separated-values",
+          "filesize": 1892554,
+          "description": "This dataset contains data for 30 cows monitored for 40 or 41 days, resulting in 1220 cow * day dataset. Due to some missing data, the dataset only contains 26,224 cow*hour observations (10.4% of missing data). Dataset 3 comes from three commercial farms. On two farms, the cows were milked at fixed times twice or three times a day, and food was delivered twice a day or only once in the morning then pushed back after each milking. The third farm was equipped with an automatic milking system, so the cows had no fixed milking times. Food was delivered in the morning and regularly pushed back by a robot. Milk was sampled daily to analyse its progesterone content; oestrus was identified by a sudden drop in progesterone for at least 3 consecutive days. This dataset contains only events of oestrus and no other types of events.",
+          "storageIdentifier": "inrae://prod-datainra:17de135d281-39f123cf9443",
+          "originalFileFormat": "text/csv",
+          "originalFormatLabel": "Comma Separated Values",
+          "originalFileSize": 2023840,
+          "originalFileName": "dataset3-1.csv",
+          "UNF": "UNF:6:FdxqtApwNTVNFVp2F9x2Rg==",
+          "rootDataFileId": -1,
+          "md5": "a83461a21f40898aa6a9268c9b036ee2",
+          "checksum": {
+            "type": "MD5",
+            "value": "a83461a21f40898aa6a9268c9b036ee2"
+          },
+          "creationDate": "2021-12-22"
+        }
+      },
+      {
+        "description": "This dataset contains data for 109,800 cow * day with 300 cows for year. Due to some missing data, the dataset only contains 2,177,207 cow*hour observations (17.3% of missing data). Dataset 4 comes from a commercial farm with 300 cows monitored for 12 months. The farm was equipped with an automatic milking system. The food was delivered in the morning and regularly pushed back by a robot. This dataset contains events of oestrus, calving, lameness, mastitis, other disease, accidents, disturbance and marginal management changes, but no occurrences of LPS, acidosis or mixing.",
+        "label": "dataset4.tab",
+        "restricted": false,
+        "version": 1,
+        "datasetVersionId": 271993,
+        "dataFile": {
+          "id": 123245,
+          "persistentId": "doi:10.15454/52J8YS/M6YTNA",
+          "pidURL": "https://doi.org/10.15454/52J8YS/M6YTNA",
+          "filename": "dataset4.tab",
+          "contentType": "text/tab-separated-values",
+          "filesize": 157249394,
+          "description": "This dataset contains data for 109,800 cow * day with 300 cows for year. Due to some missing data, the dataset only contains 2,177,207 cow*hour observations (17.3% of missing data). Dataset 4 comes from a commercial farm with 300 cows monitored for 12 months. The farm was equipped with an automatic milking system. The food was delivered in the morning and regularly pushed back by a robot. This dataset contains events of oestrus, calving, lameness, mastitis, other disease, accidents, disturbance and marginal management changes, but no occurrences of LPS, acidosis or mixing.",
+          "storageIdentifier": "inrae://prod-datainra:17de136cfea-883d83a110ca",
+          "originalFileFormat": "text/csv",
+          "originalFormatLabel": "Comma Separated Values",
+          "originalFileSize": 168135595,
+          "originalFileName": "dataset4-1.csv",
+          "UNF": "UNF:6:HgTwiSVLSdoQbc288mbVZw==",
+          "rootDataFileId": -1,
+          "md5": "e103f487afed8703ce1926912b46951c",
+          "checksum": {
+            "type": "MD5",
+            "value": "e103f487afed8703ce1926912b46951c"
+          },
+          "creationDate": "2021-12-22"
+        }
+      },
+      {
+        "description": "This table is linked to the Dataset 1. For each cow, it indicates whether the cow  received a non-steroidian anti-inflammatory drug (Ketofen\u00ae 10%, 3 mg / kg; CEVA Sant\u00e9 Animale, Libourne, France) (NSAID), or a physiological serum (0,9% NaCl, 3 mL / 100 kg, BIOLUZ, St Jean de Luz, France) (CONTROL). Cow 6664 is present in the Dataset 1, but it did not received LPS as it was lame at the time of the LPS challenge, is then noted as \u2018NONE\u2019 in the table.",
+        "label": "Table1.tab",
+        "restricted": false,
+        "version": 1,
+        "datasetVersionId": 271993,
+        "dataFile": {
+          "id": 121911,
+          "persistentId": "doi:10.15454/52J8YS/ZXYKMR",
+          "pidURL": "https://doi.org/10.15454/52J8YS/ZXYKMR",
+          "filename": "Table1.tab",
+          "contentType": "text/tab-separated-values",
+          "filesize": 391,
+          "description": "This table is linked to the Dataset 1. For each cow, it indicates whether the cow  received a non-steroidian anti-inflammatory drug (Ketofen\u00ae 10%, 3 mg / kg; CEVA Sant\u00e9 Animale, Libourne, France) (NSAID), or a physiological serum (0,9% NaCl, 3 mL / 100 kg, BIOLUZ, St Jean de Luz, France) (CONTROL). Cow 6664 is present in the Dataset 1, but it did not received LPS as it was lame at the time of the LPS challenge, is then noted as \u2018NONE\u2019 in the table.",
+          "storageIdentifier": "inrae://prod-datainra:17c9e2efbe6-aa75f58113e1",
+          "originalFileFormat": "text/csv",
+          "originalFormatLabel": "Comma Separated Values",
+          "originalFileSize": 378,
+          "originalFileName": "Table1.csv",
+          "UNF": "UNF:6:UzZfndHPPLAVZj8qjvQ7SA==",
+          "rootDataFileId": -1,
+          "md5": "692dfc9aa27e742d6826274e3f0839b2",
+          "checksum": {
+            "type": "MD5",
+            "value": "692dfc9aa27e742d6826274e3f0839b2"
+          },
+          "creationDate": "2021-10-20"
+        }
+      }
+    ]
+  }
+}

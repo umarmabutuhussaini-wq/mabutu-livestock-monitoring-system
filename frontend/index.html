@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111515" />
+  <meta name="description"
+    content="Mabutu Livestock Monitoring System — V1.0 ML Decision Support & Behavioral Telemetry" />
+  <title>SmartLivestock — Mabutu Livestock Monitoring System — AI Health-Risk Monitoring & Decision Support</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <!-- Background Visual & Responsive Telemetry Layer (Intentional High-Resolution Poster Fallback) -->
+  <div class="background-media-wrap" aria-hidden="true">
+    <img class="bg-video bg-poster" src="./assets/livestock_telemetry_poster.jpg" alt="" />
+    <div class="video-overlay"></div>
+    <canvas id="telemetry-canvas" class="telemetry-canvas"></canvas>
+  </div>
+
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand-wrap">
+        <div class="brand-mark">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="brand-text">
+          <strong>MABUTU <span>LIVESTOCK</span></strong>
+          <div class="brand-sub">HEALTH MONITORING SYSTEM</div>
+        </div>
+      </div>
+
+      <div class="nav-label">Executive & Operations</div>
+      <nav class="nav-list" aria-label="Main Navigation">
+        <button class="nav-item active" data-tab="command_center">
+          <span class="nav-num">01</span>
+          <span>Command Center</span>
+        </button>
+        <button class="nav-item" data-tab="dashboard">
+          <span class="nav-num">02</span>
+          <span>Herd Overview</span>
+        </button>
+        <button class="nav-item" data-tab="animal_timeline">
+          <span class="nav-num">03</span>
+          <span>Animal Monitoring & Timeline</span>
+        </button>
+        <button class="nav-item" data-tab="ingestion">
+          <span class="nav-num">04</span>
+          <span>Activity Ingestion</span>
+        </button>
+        <button class="nav-item" data-tab="features">
+          <span class="nav-num">05</span>
+          <span>24-Feature Assembly</span>
+        </button>
+        <button class="nav-item" data-tab="prediction">
+          <span class="nav-num">06</span>
+          <span>V1.0 Health Risk</span>
+        </button>
+        <button class="nav-item" data-tab="alerts">
+          <span class="nav-num">07</span>
+          <span>Alerts & Actions</span>
+        </button>
+        <button class="nav-item" data-tab="livestock">
+          <span class="nav-num">08</span>
+          <span>Livestock Registry</span>
+        </button>
+        <button class="nav-item" data-tab="model_intelligence">
+          <span class="nav-num">09</span>
+          <span>Model Intelligence</span>
+        </button>
+        <button class="nav-item" data-tab="control_center" id="nav-control-center">
+          <span class="nav-num">10</span>
+          <span>Control Center</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="system-tag">
+          <span class="status-pip"></span>
+          <span>FastAPI / INRAE V1.0</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Application Shell -->
+    <div class="main-wrapper">
+      <!-- Topbar Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-toggle" id="btn-mobile-menu" aria-label="Toggle navigation">☰</button>
+          <div class="crumb-trail">
+            <span>MABUTU LIVESTOCK</span>
+            <span>/</span>
+            <strong id="crumb-current">COMMAND CENTER</strong>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <!-- Quick Theme Switcher -->
+          <div class="theme-select-wrap">
+            <select id="theme-selector" class="form-select text-xs" aria-label="Select Theme">
+              <option value="dark">Dark Observatory</option>
+              <option value="light">Clinical Light</option>
+              <option value="blue">Deep Ocean</option>
+              <option value="green">Precision Pasture</option>
+            </select>
+          </div>
+
+          <div class="model-badge">
+            <span class="status-pip"></span>
+            <span>MODEL: health-risk-model-inrae-v1.0</span>
+          </div>
+
+          <div id="auth-user-badge" class="user-badge hidden"></div>
+          <button class="btn-primary btn-sm" id="btn-header-login">Sign In</button>
+          <button class="btn-secondary btn-sm hidden" id="btn-header-logout">Sign Out</button>
+        </div>
+      </header>
+
+      <!-- Dynamic Page Content -->
+      <main class="content-area" id="app-main-content">
+        <!-- Rendered dynamically by app.js -->
+        <div class="loading-spinner">Initializing Mabutu Livestock Monitoring System Interface...</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Production Authentication Modal -->
+  <div id="login-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="login-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="login-title">Sign In to Mabutu Livestock Monitoring System</h3>
+        <button class="close-btn" id="btn-close-login" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="login-error-banner" class="login-error-banner hidden" role="alert">
+          <span class="error-icon">⚠️</span>
+          <span id="login-error-text">Authentication failed.</span>
+        </div>
+
+        <form id="login-form" class="app-form" autocomplete="on">
+          <div class="form-group mb-3">
+            <label for="login-id" class="text-xs font-semibold block mb-1">Username or Work Email</label>
+            <input type="text" id="login-id" class="form-input" placeholder="e.g. admin or user@farm.test" required autocomplete="username" />
+          </div>
+
+          <div class="form-group mb-2">
+            <label for="login-pw" class="text-xs font-semibold block mb-1">Account Password</label>
+            <div class="password-input-wrap">
+              <input type="password" id="login-pw" class="form-input" placeholder="Enter your password" required autocomplete="current-password" />
+              <button type="button" class="btn-toggle-pw" id="btn-toggle-pw" aria-label="Toggle password visibility">👁️</button>
+            </div>
+          </div>
+
+          <div class="auth-sub-row mb-4">
+            <label class="remember-label">
+              <input type="checkbox" id="login-remember" />
+              <span>Remember this workstation</span>
+            </label>
+            <button type="button" class="btn-link text-xs" id="btn-open-forgot">Forgot Password?</button>
+          </div>
+
+          <div class="modal-actions">
+            <button type="submit" id="btn-submit-login" class="btn-primary" style="width: 100%;">
+              <span id="login-btn-text">Authenticate & Sign In</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Self-Service Password Recovery Modal -->
+  <div id="forgot-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="forgot-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="forgot-title">Reset Account Password</h3>
+        <button class="close-btn" id="btn-close-forgot" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="forgot-status-banner" class="login-error-banner hidden" role="alert">
+          <span id="forgot-status-text"></span>
+        </div>
+
+        <!-- Step 1: Request OTP -->
+        <div id="forgot-step-1">
+          <p class="text-xs text-secondary mb-3">
+            Enter your registered account email to receive a secure one-time passcode (OTP).
+          </p>
+          <div class="form-group mb-3">
+            <label class="text-xs font-semibold block mb-1">Registered Email Address</label>
+            <input type="email" id="forgot-email" class="form-input" placeholder="user@farm.test" required />
+          </div>
+          <button type="button" id="btn-send-otp" class="btn-primary" style="width: 100%;">
+            Send Verification Code
+          </button>
+        </div>
+
+        <!-- Step 2: Verify OTP -->
+        <div id="forgot-step-2" class="hidden">
+          <p class="text-xs text-secondary mb-3">
+            Enter the 6-digit verification code sent to your email.
+          </p>
+          <div class="form-group mb-3">
+            <label class="text-xs font-semibold block mb-1">6-Digit OTP Code</label>
+            <input type="text" id="forgot-otp" class="form-input font-mono text-center" maxlength="6" placeholder="123456" />
+          </div>
+          <button type="button" id="btn-verify-otp" class="btn-primary" style="width: 100%;">
+            Verify Code
+          </button>
+        </div>
+
+        <!-- Step 3: New Password -->
+        <div id="forgot-step-3" class="hidden">
+          <p class="text-xs text-secondary mb-3">
+            Choose a strong new password (minimum 8 characters, letters, numbers, and symbols).
+          </p>
+          <div class="form-group mb-3">
+            <label class="text-xs font-semibold block mb-1">New Password</label>
+            <input type="password" id="forgot-new-pw" class="form-input" placeholder="New strong password" />
+          </div>
+          <div class="form-group mb-3">
+            <label class="text-xs font-semibold block mb-1">Confirm New Password</label>
+            <input type="password" id="forgot-confirm-pw" class="form-input" placeholder="Confirm new password" />
+          </div>
+          <button type="button" id="btn-submit-reset" class="btn-primary" style="width: 100%;">
+            Update Password & Return to Login
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" aria-live="polite"></div>
+
+  <!-- Application Bootstrap -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+
+</html>

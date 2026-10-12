@@ -1,0 +1,23 @@
+{
+  "include": [
+    "backend",
+    "scripts"
+  ],
+  "extraPaths": [
+    "backend"
+  ],
+  "executionEnvironments": [
+    {
+      "root": "backend",
+      "extraPaths": [
+        "backend"
+      ]
+    },
+    {
+      "root": "scripts",
+      "extraPaths": [
+        "backend"
+      ]
+    }
+  ]
+}

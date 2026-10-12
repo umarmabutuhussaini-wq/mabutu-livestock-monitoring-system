@@ -1,0 +1,12 @@
+project-includes = [
+    "backend",
+    "scripts",
+]
+search-path = ["backend"]
+infer-with-first-use = false
+
+[[sub-config]]
+matches = "backend"
+
+[[sub-config]]
+matches = "scripts"

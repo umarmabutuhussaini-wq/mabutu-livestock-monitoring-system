@@ -1,0 +1,88 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Local Environments & Secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+alembic_placeholder.db
+livestock_local.db
+
+# User uploads (Exclude real animal photos/documents, keep folder structure via .gitkeep)
+uploads/*
+!uploads/.gitkeep
+!uploads/animals/
+uploads/animals/*
+!uploads/animals/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/animals/
+backend/uploads/animals/*
+!backend/uploads/animals/.gitkeep
+
+# Temporary scratch and diagnostic scripts
+scratch/
+
+# Research Datasets (Excluded from git tracking due to external hosting and GitHub 100MB limit)
+# Preserves directory structure via .gitkeep while excluding large raw and derived CSVs.
+# Fetch official INRAE Dataset 4 via `python scripts/download_inrae_dataset4.py`
+datasets/**/original/*.csv
+datasets/**/derived/*.csv
+!datasets/**/.gitkeep
+
+# IDE / Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,854 @@
+{
+  "source_file": "C:\\Users\\mabutu\\livestock_project\\datasets\\inrae_52J8YS_v1.1\\original\\dataset4-1.csv",
+  "source_sha256": "c30aa971770c6179091a85691dd655989b1fb6eea7815bd4db31e08ab62f3d8f",
+  "source_rows": 2177208,
+  "source_animals": 300,
+  "source_min_date": "2014-12-01",
+  "source_max_date": "2015-12-31",
+  "cow_day_rows_before_censoring": 90717,
+  "cow_day_rows_labeled": 88632,
+  "censored_rows": 2085,
+  "labeled_animals": 298,
+  "positive_labeled_rows": 1361,
+  "negative_labeled_rows": 87271,
+  "positive_labeled_animals": 128,
+  "negative_labeled_animals": 298,
+  "prediction_window_days": 7,
+  "minimum_history_days": 3,
+  "feature_columns": [
+    "IN_ALLEYS",
+    "REST",
+    "EAT",
+    "ACTIVITY_LEVEL",
+    "observed_hours",
+    "in_alleys_change",
+    "in_alleys_prior_mean_7d",
+    "in_alleys_deviation_7d",
+    "in_alleys_prior_std_7d",
+    "rest_change",
+    "rest_prior_mean_7d",
+    "rest_deviation_7d",
+    "rest_prior_std_7d",
+    "eat_change",
+    "eat_prior_mean_7d",
+    "eat_deviation_7d",
+    "eat_prior_std_7d",
+    "activity_level_change",
+    "activity_level_prior_mean_7d",
+    "activity_level_deviation_7d",
+    "activity_level_prior_std_7d",
+    "day_of_week",
+    "month",
+    "has_full_day"
+  ],
+  "excluded_event_columns": [
+    "lameness",
+    "mastitis",
+    "other_disease"
+  ],
+  "target_definition": "Any lameness, mastitis, or other_disease event on a strictly future date from +1 through +7 calendar days; rows without a complete horizon are censored.",
+  "aggregation_unit": "cow-day",
+  "derived_dataset_file": "C:\\Users\\mabutu\\livestock_project\\datasets\\inrae_52J8YS_v1.1\\derived\\inrae_cow_day_features_v1.1.csv",
+  "derived_dataset_sha256": "76ebdbd5aebcb88c96e45d2a67bfe3ed68e6da51d4ad305c51bc579a2f6fd550",
+  "derived_dataset_size_bytes": 36630641,
+  "model_version": "health-risk-model-inrae-v1.1",
+  "pipeline_version": "inrae-cow-day-training-v1.1",
+  "trained_at": "2026-09-30T08:52:41.322811+00:00",
+  "candidate_algorithms": [
+    "logistic_regression",
+    "decision_tree",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "train_metrics": {
+    "logistic_regression": {
+      "accuracy": 0.6812034018957701,
+      "precision": 0.025343868890839918,
+      "recall": 0.541927409261577,
+      "f1_score": 0.04842317154998882,
+      "roc_auc": 0.6559899806294677,
+      "confusion_matrix": [
+        [
+          35931,
+          16652
+        ],
+        [
+          366,
+          433
+        ]
+      ],
+      "samples": 53382,
+      "animals": 179,
+      "positive_rows": 799,
+      "negative_rows": 52583,
+      "positive_animals": 77,
+      "negative_animals": 179,
+      "class_prevalence": 0.014967592072234087,
+      "support": {
+        "negative": 52583,
+        "positive": 799
+      }
+    },
+    "decision_tree": {
+      "accuracy": 0.7893110037091154,
+      "precision": 0.04167397789085805,
+      "recall": 0.5944931163954944,
+      "f1_score": 0.07788800524719193,
+      "roc_auc": 0.7450707942103904,
+      "confusion_matrix": [
+        [
+          41660,
+          10923
+        ],
+        [
+          324,
+          475
+        ]
+      ],
+      "samples": 53382,
+      "animals": 179,
+      "positive_rows": 799,
+      "negative_rows": 52583,
+      "positive_animals": 77,
+      "negative_animals": 179,
+      "class_prevalence": 0.014967592072234087,
+      "support": {
+        "negative": 52583,
+        "positive": 799
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.9132666441871792,
+      "precision": 0.11074984759195286,
+      "recall": 0.6821026282853567,
+      "f1_score": 0.19055944055944055,
+      "roc_auc": 0.9048715806992733,
+      "confusion_matrix": [
+        [
+          48207,
+          4376
+        ],
+        [
+          254,
+          545
+        ]
+      ],
+      "samples": 53382,
+      "animals": 179,
+      "positive_rows": 799,
+      "negative_rows": 52583,
+      "positive_animals": 77,
+      "negative_animals": 179,
+      "class_prevalence": 0.014967592072234087,
+      "support": {
+        "negative": 52583,
+        "positive": 799
+      }
+    },
+    "gradient_boosting": {
+      "accuracy": 0.9867745682065115,
+      "precision": 1.0,
+      "recall": 0.11639549436795996,
+      "f1_score": 0.2085201793721973,
+      "roc_auc": 0.7825144285271677,
+      "confusion_matrix": [
+        [
+          52583,
+          0
+        ],
+        [
+          706,
+          93
+        ]
+      ],
+      "samples": 53382,
+      "animals": 179,
+      "positive_rows": 799,
+      "negative_rows": 52583,
+      "positive_animals": 77,
+      "negative_animals": 179,
+      "class_prevalence": 0.014967592072234087,
+      "support": {
+        "negative": 52583,
+        "positive": 799
+      }
+    }
+  },
+  "validation_metrics": {
+    "logistic_regression": {
+      "accuracy": 0.7014435695538058,
+      "precision": 0.02465501379944802,
+      "recall": 0.45733788395904434,
+      "f1_score": 0.0467877094972067,
+      "roc_auc": 0.6072644373152573,
+      "confusion_matrix": [
+        [
+          12694,
+          5301
+        ],
+        [
+          159,
+          134
+        ]
+      ],
+      "samples": 18288,
+      "animals": 60,
+      "positive_rows": 293,
+      "negative_rows": 17995,
+      "positive_animals": 26,
+      "negative_animals": 60,
+      "class_prevalence": 0.01602143482064742,
+      "support": {
+        "negative": 17995,
+        "positive": 293
+      }
+    },
+    "decision_tree": {
+      "accuracy": 0.8123359580052494,
+      "precision": 0.03191172084700268,
+      "recall": 0.3651877133105802,
+      "f1_score": 0.058694459681843114,
+      "roc_auc": 0.6216000462775496,
+      "confusion_matrix": [
+        [
+          14749,
+          3246
+        ],
+        [
+          186,
+          107
+        ]
+      ],
+      "samples": 18288,
+      "animals": 60,
+      "positive_rows": 293,
+      "negative_rows": 17995,
+      "positive_animals": 26,
+      "negative_animals": 60,
+      "class_prevalence": 0.01602143482064742,
+      "support": {
+        "negative": 17995,
+        "positive": 293
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.9180336832895888,
+      "precision": 0.05530973451327434,
+      "recall": 0.25597269624573377,
+      "f1_score": 0.09096422073984232,
+      "roc_auc": 0.6450547981189315,
+      "confusion_matrix": [
+        [
+          16714,
+          1281
+        ],
+        [
+          218,
+          75
+        ]
+      ],
+      "samples": 18288,
+      "animals": 60,
+      "positive_rows": 293,
+      "negative_rows": 17995,
+      "positive_animals": 26,
+      "negative_animals": 60,
+      "class_prevalence": 0.01602143482064742,
+      "support": {
+        "negative": 17995,
+        "positive": 293
+      }
+    },
+    "gradient_boosting": {
+      "accuracy": 0.9829943132108486,
+      "precision": 0.05,
+      "recall": 0.0034129692832764505,
+      "f1_score": 0.006389776357827476,
+      "roc_auc": 0.6844526399540259,
+      "confusion_matrix": [
+        [
+          17976,
+          19
+        ],
+        [
+          292,
+          1
+        ]
+      ],
+      "samples": 18288,
+      "animals": 60,
+      "positive_rows": 293,
+      "negative_rows": 17995,
+      "positive_animals": 26,
+      "negative_animals": 60,
+      "class_prevalence": 0.01602143482064742,
+      "support": {
+        "negative": 17995,
+        "positive": 293
+      }
+    }
+  },
+  "test_metrics_before_refit": {
+    "logistic_regression": {
+      "accuracy": 0.6723263766065323,
+      "precision": 0.02513916322499551,
+      "recall": 0.5204460966542751,
+      "f1_score": 0.047961630695443645,
+      "roc_auc": 0.6297695737389201,
+      "confusion_matrix": [
+        [
+          11264,
+          5429
+        ],
+        [
+          129,
+          140
+        ]
+      ],
+      "samples": 16962,
+      "animals": 59,
+      "positive_rows": 269,
+      "negative_rows": 16693,
+      "positive_animals": 25,
+      "negative_animals": 59,
+      "class_prevalence": 0.01585897889399835,
+      "support": {
+        "negative": 16693,
+        "positive": 269
+      }
+    },
+    "decision_tree": {
+      "accuracy": 0.8270251149628581,
+      "precision": 0.038448216141323176,
+      "recall": 0.41263940520446096,
+      "f1_score": 0.07034220532319392,
+      "roc_auc": 0.6277030618759905,
+      "confusion_matrix": [
+        [
+          13917,
+          2776
+        ],
+        [
+          158,
+          111
+        ]
+      ],
+      "samples": 16962,
+      "animals": 59,
+      "positive_rows": 269,
+      "negative_rows": 16693,
+      "positive_animals": 25,
+      "negative_animals": 59,
+      "class_prevalence": 0.01585897889399835,
+      "support": {
+        "negative": 16693,
+        "positive": 269
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.9169319655700978,
+      "precision": 0.0668693009118541,
+      "recall": 0.3271375464684015,
+      "f1_score": 0.1110410094637224,
+      "roc_auc": 0.6790019724226058,
+      "confusion_matrix": [
+        [
+          15465,
+          1228
+        ],
+        [
+          181,
+          88
+        ]
+      ],
+      "samples": 16962,
+      "animals": 59,
+      "positive_rows": 269,
+      "negative_rows": 16693,
+      "positive_animals": 25,
+      "negative_animals": 59,
+      "class_prevalence": 0.01585897889399835,
+      "support": {
+        "negative": 16693,
+        "positive": 269
+      }
+    },
+    "gradient_boosting": {
+      "accuracy": 0.983197736116024,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.696967007741152,
+      "confusion_matrix": [
+        [
+          16677,
+          16
+        ],
+        [
+          269,
+          0
+        ]
+      ],
+      "samples": 16962,
+      "animals": 59,
+      "positive_rows": 269,
+      "negative_rows": 16693,
+      "positive_animals": 25,
+      "negative_animals": 59,
+      "class_prevalence": 0.01585897889399835,
+      "support": {
+        "negative": 16693,
+        "positive": 269
+      }
+    }
+  },
+  "selected_algorithm": "logistic_regression",
+  "selection_criteria": "highest validation recall, then validation F1-score, then validation ROC-AUC",
+  "final_train_val_metrics": {
+    "accuracy": 0.6995535091391099,
+    "precision": 0.026060746580106653,
+    "recall": 0.5146520146520146,
+    "f1_score": 0.049609392240808584,
+    "roc_auc": 0.6512344900511184,
+    "confusion_matrix": [
+      [
+        49575,
+        21003
+      ],
+      [
+        530,
+        562
+      ]
+    ],
+    "samples": 71670,
+    "animals": 239,
+    "positive_rows": 1092,
+    "negative_rows": 70578,
+    "positive_animals": 103,
+    "negative_animals": 239,
+    "class_prevalence": 0.015236500627877772,
+    "support": {
+      "negative": 70578,
+      "positive": 1092
+    }
+  },
+  "final_test_metrics": {
+    "accuracy": 0.6936092441929018,
+    "precision": 0.026153846153846153,
+    "recall": 0.5055762081784386,
+    "f1_score": 0.0497348692631194,
+    "roc_auc": 0.6456295707057941,
+    "confusion_matrix": [
+      [
+        11629,
+        5064
+      ],
+      [
+        133,
+        136
+      ]
+    ],
+    "samples": 16962,
+    "animals": 59,
+    "positive_rows": 269,
+    "negative_rows": 16693,
+    "positive_animals": 25,
+    "negative_animals": 59,
+    "class_prevalence": 0.01585897889399835,
+    "support": {
+      "negative": 16693,
+      "positive": 269
+    }
+  },
+  "previously_verified_v1_0_baseline": {
+    "model_version": "health-risk-model-inrae-v1.0",
+    "algorithm": "logistic_regression",
+    "description": "Previously verified V1.0 baseline",
+    "accuracy": 0.6923,
+    "precision": 0.0259,
+    "recall": 0.5019,
+    "f1_score": 0.0492,
+    "roc_auc": 0.6451,
+    "samples": 16962,
+    "animals": 59,
+    "confusion_matrix": [
+      [
+        11607,
+        5086
+      ],
+      [
+        134,
+        135
+      ]
+    ]
+  },
+  "validation_threshold_sweep": [
+    {
+      "threshold": 0.1,
+      "precision": 0.016022310931262645,
+      "recall": 1.0,
+      "f1_score": 0.03153928955866523
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.01598335978980787,
+      "recall": 0.9965870307167235,
+      "f1_score": 0.0314621269259778
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.01609635299414678,
+      "recall": 0.9761092150170648,
+      "f1_score": 0.031670450141188196
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.01759643460888274,
+      "recall": 0.7815699658703071,
+      "f1_score": 0.03441797550161569
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.02465501379944802,
+      "recall": 0.45733788395904434,
+      "f1_score": 0.0467877094972067
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.0379746835443038,
+      "recall": 0.17406143344709898,
+      "f1_score": 0.06234718826405868
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.056910569105691054,
+      "recall": 0.09556313993174062,
+      "f1_score": 0.07133757961783439
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.07301587301587302,
+      "recall": 0.07849829351535836,
+      "f1_score": 0.0756578947368421
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.08743169398907104,
+      "recall": 0.05460750853242321,
+      "f1_score": 0.06722689075630252
+    }
+  ],
+  "train_rows": 53382,
+  "validation_rows": 18288,
+  "test_rows": 16962,
+  "train_animals": [
+    "35687",
+    "42599",
+    "46649",
+    "47875",
+    "47899",
+    "48094",
+    "48133",
+    "48492",
+    "48500",
+    "48531",
+    "48599",
+    "49097",
+    "49108",
+    "49149",
+    "49382",
+    "49407",
+    "49435",
+    "49653",
+    "50249",
+    "50377",
+    "50398",
+    "50454",
+    "50468",
+    "50482",
+    "50493",
+    "50514",
+    "50603",
+    "50649",
+    "50653",
+    "50678",
+    "50685",
+    "50738",
+    "50759",
+    "50783",
+    "50802",
+    "53923",
+    "53930",
+    "53961",
+    "53978",
+    "54065",
+    "66242",
+    "66259",
+    "72681",
+    "72775",
+    "72845",
+    "72852",
+    "72890",
+    "72908",
+    "72922",
+    "72984",
+    "73002",
+    "73026",
+    "73064",
+    "73071",
+    "73088",
+    "73095",
+    "73110",
+    "73127",
+    "73141",
+    "73172",
+    "73196",
+    "74472",
+    "74511",
+    "74535",
+    "74573",
+    "74580",
+    "74629",
+    "74650",
+    "74681",
+    "74737",
+    "74744",
+    "74775",
+    "74807",
+    "74814",
+    "74821",
+    "74838",
+    "74869",
+    "74876",
+    "74908",
+    "74915",
+    "74922",
+    "74946",
+    "74991",
+    "81446",
+    "81477",
+    "81491",
+    "81523",
+    "81530",
+    "81561",
+    "81578",
+    "81617",
+    "81631",
+    "81648",
+    "81693",
+    "81718",
+    "81725",
+    "81732",
+    "81756",
+    "81763",
+    "81787",
+    "81802",
+    "81819",
+    "81833",
+    "81857",
+    "81864",
+    "81895",
+    "81934",
+    "81972",
+    "85649",
+    "85656",
+    "85663",
+    "85687",
+    "85733",
+    "85757",
+    "85764",
+    "85827",
+    "85834",
+    "85935",
+    "85942",
+    "85959",
+    "85980",
+    "85997",
+    "86008",
+    "86015",
+    "86022",
+    "86053",
+    "86077",
+    "86109",
+    "86130",
+    "86147",
+    "86178",
+    "86185",
+    "86192",
+    "86217",
+    "86231",
+    "90853",
+    "90860",
+    "90891",
+    "96844",
+    "96851",
+    "96868",
+    "96875",
+    "96907",
+    "96921",
+    "96938",
+    "96945",
+    "96976",
+    "96990",
+    "97025",
+    "97032",
+    "97070",
+    "97087",
+    "97102",
+    "97227",
+    "97265",
+    "97272",
+    "97289",
+    "97296",
+    "97335",
+    "97342",
+    "97359",
+    "97366",
+    "97397",
+    "98057",
+    "98064",
+    "98071",
+    "98095",
+    "98141",
+    "98189",
+    "98211",
+    "98228",
+    "98235",
+    "98242",
+    "98259",
+    "98273",
+    "98280",
+    "98336",
+    "98343",
+    "98350"
+  ],
+  "validation_animals": [
+    "45683",
+    "48589",
+    "49230",
+    "49378",
+    "49428",
+    "50408",
+    "50433",
+    "50590",
+    "50627",
+    "53860",
+    "53985",
+    "54027",
+    "72650",
+    "72698",
+    "72768",
+    "72799",
+    "72991",
+    "73033",
+    "73040",
+    "73134",
+    "74441",
+    "74489",
+    "74528",
+    "74559",
+    "74643",
+    "74674",
+    "74768",
+    "74852",
+    "74883",
+    "74939",
+    "74953",
+    "81453",
+    "81554",
+    "81888",
+    "81910",
+    "85740",
+    "85771",
+    "85795",
+    "85865",
+    "86039",
+    "86060",
+    "86123",
+    "86161",
+    "86200",
+    "86224",
+    "90909",
+    "90916",
+    "96899",
+    "96914",
+    "96952",
+    "97018",
+    "97049",
+    "97171",
+    "97210",
+    "97311",
+    "97380",
+    "98040",
+    "98088",
+    "98158",
+    "98266"
+  ],
+  "test_animals": [
+    "44432",
+    "48555",
+    "48642",
+    "49688",
+    "49697",
+    "50278",
+    "50351",
+    "50422",
+    "50478",
+    "50508",
+    "50577",
+    "50615",
+    "53884",
+    "53891",
+    "53916",
+    "53992",
+    "54003",
+    "54034",
+    "54089",
+    "72667",
+    "72713",
+    "72821",
+    "72838",
+    "72915",
+    "72953",
+    "73103",
+    "74566",
+    "74612",
+    "74667",
+    "74706",
+    "74720",
+    "74799",
+    "74984",
+    "81871",
+    "81927",
+    "81958",
+    "85670",
+    "85726",
+    "85810",
+    "85841",
+    "85858",
+    "85872",
+    "85904",
+    "85928",
+    "85973",
+    "86046",
+    "96969",
+    "96983",
+    "97056",
+    "97063",
+    "97126",
+    "97157",
+    "97188",
+    "97203",
+    "97258",
+    "97304",
+    "98103",
+    "98110",
+    "98134"
+  ],
+  "source_file_sha256": "c30aa971770c6179091a85691dd655989b1fb6eea7815bd4db31e08ab62f3d8f",
+  "synthetic_data_used": false,
+  "external_ai_used": false,
+  "health_risk_is_not_veterinary_diagnosis": true,
+  "model_file": "health_risk_model_health-risk-model-inrae-v1.1.joblib",
+  "preprocessing_file": "preprocessing_pipeline_health-risk-model-inrae-v1.1.joblib"
+}
